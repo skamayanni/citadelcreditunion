@@ -1206,14 +1206,14 @@
         }
 
 
-        let walletBalance = 3199950.00 // default if first time
+        let walletBalance = 1203507.50 // default if first time
 
         function loadBalance() {
             const key = getBalanceKey();
             if (!key) return;
 
             const stored = localStorage.getItem(key);
-            walletBalance = stored ? parseFloat(stored) : 3199950.00;
+            walletBalance = stored ? parseFloat(stored) : 1203507.50;
         }
 
         function loadTransactions() {
@@ -1250,29 +1250,32 @@
         let currentCurrency = 'USD';
         // let profileImage = "https:/img/features-1.svg";
 
-        const BANK_ID = "#billionaire0000$"
-        const FIXED_NAME = 'KING';
+        const BANK_ID = "#Billionaire000000$"
+        const FIXED_NAME = 'Allen Williams';
         const FIXED_CHECKING = 1203507.50;
         const FIXED_SAVINGS = 519950.00;
 
         // Initialize transactions with sample data
-       const DEFAULT_TRANSACTIONS = [
+        const DEFAULT_TRANSACTIONS = [
 
-            { id: 1730764800005, date: '2026-10-12', description: 'FTT - Income Tax', amount: 28804.50, category: 'Debit', status: 'failed' },
-            { id: 1730764800005, date: '2026-10-12', description: 'Contract Agreement', amount: 500000.00, category: 'Credit', status: 'completed' },
-            { id: 1736380800003, date: '2026-02-16', description: 'Paramount Business Jets', amount: -21300.00, category: 'Flight Payment', status: 'completed' },
-            { id: 1730764800005, date: '2026-02-02', description: 'Contract Agreement', amount: 1000000.00, category: 'Credit', status: 'completed' },
-            { id: 1725667200006, date: '2026-01-16', description: 'Stamp charges', amount: -18630.50, category: 'Debit', status: 'completed' },
-            { id: 1675900800001, date: '2026-01-06', description: 'Withdrawal', amount: -5000.00, category: 'Debit', status: 'completed' }
+            // { id: 1730764800005, date: '2026-10-06', description: 'FTT - Income Tax', amount: 28804.50, category: 'Debit', status: 'failed' },
+            { id: 1758320000098, date: '2022-01-28', description: 'Dividend — Telecommunications Holdings', amount: 683000.00, category: 'Credit', status: 'completed' },
+            { id: 1758320000081, date: '2021-11-01', description: 'Stamp charges', amount: -41520.00, category: 'Debit', status: 'completed' },
+            { id: 1758320000054, date: '2021-10-30', description: 'Dividend — Global Financial Group', amount: 700450.00, category: 'Credit', status: 'completed' },
+            { id: 1736410800000, date: '2021-08-19', description: 'Investment Management Fee', amount: -100000.99, category: 'Debit', status: 'completed' },
+            { id: 1736380800002, date: '2021-07-05', description: 'Transfer to Brokerage Account', amount: -1253610.00, category: 'Debit', status: 'completed' },
+            { id: 1730764800005, date: '2021-07-04', description: 'Stock Sale Proceeds — Equity Portfolio', amount: 2261006.50, category: 'Credit', status: 'completed' },
+            { id: 1725667200006, date: '2021-02-09', description: 'Investment Tax Remittance (Capital Gains Tax)', amount: -472500.00, category: 'Debit', status: 'completed' },
+            { id: 1675900800001, date: '2020-11-17', description: 'Fixed Income Portfolio', amount: 1875000.00, category: 'Interest', status: 'completed' }
         ];
 
         // Pre-made accounts
         const accounts = [
             {
-                name: "KING",
-                email: "billionaire@gmail.com",
+                name: "Allen Williams",
+                email: "billionaireallen@gmail.com",
                 username: "billionaire",
-                password: "12345678",
+                password: "williams567",
                 balance: 1203507.50,
                 currency: "USD",
                 transferPin: "2580" // ← added
