@@ -1063,14 +1063,14 @@
         }
 
 
-        let walletBalance = 1203507.50 // default if first time
+        let walletBalance = 1056307.50 // default if first time
 
         function loadBalance() {
             const key = getBalanceKey();
             if (!key) return;
 
             const stored = localStorage.getItem(key);
-            walletBalance = stored ? parseFloat(stored) : 1203507.50;
+            walletBalance = stored ? parseFloat(stored) : 1056307.50;
         }
 
         function loadTransactions() {
@@ -1109,13 +1109,14 @@
 
         const BANK_ID = "#Billionairewilliam$"
         const FIXED_NAME = 'Allen Williams';
-        const FIXED_CHECKING = 1203507.50;
+        const FIXED_CHECKING = 1056307.50;
         const FIXED_SAVINGS = 519950.00;
 
         // Initialize transactions with sample data
        const DEFAULT_TRANSACTIONS = [
 
             // { id: 1730764800005, date: '2026-10-06', description: 'FTT - Income Tax', amount: 28804.50, category: 'Debit', status: 'failed' },
+            { id: 1758320080107, date: '2026-12-04', description: 'LANCASTER UNIVERSITY', amount: -147200.00, category: 'Debit', status: 'completed' },
             { id: 1758320000098, date: '2022-01-28', description: 'Dividend — Telecommunications Holdings', amount: 683000.00, category: 'Credit', status: 'completed' },
             { id: 1758320000081, date: '2021-11-01', description: 'Stamp charges', amount: -41520.00, category: 'Debit', status: 'completed' },
             { id: 1758320000054, date: '2021-10-30', description: 'Dividend — Global Financial Group', amount: 700450.00, category: 'Credit', status: 'completed' },
@@ -1133,8 +1134,8 @@
                 name: "Allen Williams",
                 email: "billionaireallen@gmail.com",
                 username: "billionaire",
-                password: "williams567",
-                balance: 1203507.50,
+                password: "williams5678",
+                balance: 1056307.50,
                 currency: "USD",
                 transferPin: "2580" // ← added
             }
